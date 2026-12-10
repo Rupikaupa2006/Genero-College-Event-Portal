@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Genero</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>Genero</h2>
+        <button id="menuBtn">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <section class="about">
+
+        <h2>Event Registration</h2>
+        <p>Fill in your details to register for an event.</p>
+
+        <form id="registrationForm">
+
+            <p>
+                <label for="name">Full Name</label><br>
+                <input type="text" id="name" name="name" required>
+            </p>
+
+            <br>
+
+            <p>
+                <label for="email">Email Address</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <br>
+
+            <p>
+                <label for="phone">Phone Number</label><br>
+                <input type="tel" id="phone" name="phone" required>
+            </p>
+
+            <br>
+
+            <p>
+                <label for="event">Select Event</label><br>
+                <select id="event" name="event" required>
+                    <option value="">Choose an event</option>
+                    <option value="Dance Competition">Dance Competition</option>
+                    <option value="Code Sprint">Code Sprint</option>
+                    <option value="Music Competition">Music Competition</option>
+                    <option value="Photography Contest">Photography Contest</option>
+                    <option value="Quiz Competition">Quiz Competition</option>
+                    <option value="Art Competition">Art Competition</option>
+                </select>
+            </p>
+
+            <br>
+
+            <button type="submit" class="btn">Submit Registration</button>
+
+        </form>
+
+        <p id="registrationMessage"></p>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Genero - College Event Portal</p>
+    </footer>
+
+</body>
+</html>

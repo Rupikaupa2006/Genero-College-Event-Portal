@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Genero</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>Genero</h2>
+        <button id="menuBtn">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-section">
+        <h1>Contact Us</h1>
+        <p>Have any questions? Send us a message.</p>
+
+        <div class="contact-details">
+            <p><strong>Email:</strong> genero.events@gmail.com</p>
+            <p><strong>Phone:</strong> +91 9876543210</p>
+            <p><strong>Address:</strong> College Campus, Ghaziabad</p>
+        </div>
+
+        <form id="contactForm">
+
+            <p>
+                <label for="contactName">Name</label>
+                <input type="text" id="contactName" required>
+            </p>
+
+            <p>
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" required>
+            </p>
+
+            <p>
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" required></textarea>
+            </p>
+
+            <button type="submit" class="btn">Send Message</button>
+
+        </form>
+
+        <p id="contactMessage"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Genero - College Event Portal</p>
+    </footer>
+
+</body>
+</html>
