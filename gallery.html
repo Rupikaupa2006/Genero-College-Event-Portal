@@ -1,63 +1,57 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery - Genero</title>
+    <title>Gallery | Genero</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
-
 <body>
-
-    <nav class="navbar">
-        <h2>Genero</h2>
-        <button id="menuBtn">☰</button>
-
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="events.html">Events</a></li>
-            <li><a href="schedule.html">Schedule</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="register.html">Register</a></li>
-        </ul>
+<header>
+    <nav class="wrap nav">
+        <a class="logo" href="index.html">genero<span>.</span></a>
+        <button id="menuBtn" class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div id="navLinks" class="links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="register.html">Register</a>
+            <a href="my-registrations.html">My Fest</a>
+        </div>
     </nav>
-
-    <section class="page-section">
-        <h1>Event Gallery</h1>
-        <p>Some moments from college activities and celebrations.</p>
-
-        <div class="gallery-container">
-
-            <div class="gallery-card">
-                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500" alt="Music event">
-                <h3>Music Event</h3>
-            </div>
-
-            <div class="gallery-card">
-                <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=500" alt="Dance event">
-                <h3>Dance Performance</h3>
-            </div>
-
-            <div class="gallery-card">
-                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500" alt="Coding event">
-                <h3>Technical Event</h3>
-            </div>
-
-            <div class="gallery-card">
-                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=500" alt="Art event">
-                <h3>Art Competition</h3>
-            </div>
-
+</header>
+<main>
+    <section class="pagehead"><div class="wrap">
+        <p class="eyebrow">A LOOK BACK</p>
+        <h1>Moments at Genero</h1>
+        <p>Little glimpses of the energy, creativity and fun.</p>
+    </div></section>
+    <section class="wrap section">
+        <div class="gallery-intro"><p class="eyebrow">THE GOOD TIMES</p><h2>Every picture tells a story.</h2></div>
+        <div id="galleryGrid" class="gallery">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80" alt="Festival crowd">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=80" alt="Live performance">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Students working">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=80" alt="College campus">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=80" alt="Concert lights">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="Students together">
         </div>
     </section>
-
-    <footer>
-        <p>&copy; 2026 Genero - College Event Portal</p>
-    </footer>
-
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image">
+        <button id="closeLightbox" aria-label="Close image" type="button">×</button>
+        <img id="lightboxImage" alt="Enlarged gallery image">
+    </div>
+</main>
+<footer>
+    <div class="wrap foot">
+        <b>genero.</b>
+        <span>Made for moments that matter.</span>
+        <span>© <span id="year"></span> Genero College Fest</span>
+    </div>
+</footer>
 </body>
 </html>

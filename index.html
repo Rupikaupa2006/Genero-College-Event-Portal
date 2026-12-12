@@ -1,96 +1,188 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Genero - College Event Portal</title>
-
+    <title>Genero | Your Campus, Your Festival</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
-
 <body>
-
-    <nav class="navbar">
-
-        <h2>Genero</h2>
-
-        <button id="menuBtn">☰</button>
-
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="events.html">Events</a></li>
-            <li><a href="schedule.html">Schedule</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="register.html">Register</a></li>
-        </ul>
-
+<header>
+    <nav class="wrap nav">
+        <a class="logo" href="index.html">genero<span>.</span></a>
+        <button id="menuBtn" class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div id="navLinks" class="links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="register.html">Register</a>
+            <a href="my-registrations.html">My Fest</a>
+        </div>
     </nav>
-    <section class="home">
+</header>
 
-        <h1>Welcome to Genero!</h1>
+<main>
+    <div class="announcement">
+        <div class="wrap announcement-inner">
+            <span class="announcement-dot"></span>
+            <p>THE COUNTDOWN IS ON — THREE DAYS. SIX EVENTS. ONE CAMPUS.</p>
+            <a href="events.html">Explore the line-up →</a>
+        </div>
+    </div>
 
-        <p>
-            Discover exciting college events, participate in competitions
-            and create unforgettable memories.
-        </p>
-
-        <a href="events.html" class="btn">Explore Events</a>
-
-    </section>
-
-    <section class="about">
-
-        <h2>About Genero</h2>
-
-        <p>
-            Genero is a college event portal where students can explore
-            upcoming events, register for competitions and stay updated
-            with college activities.
-        </p>
-
-    </section>
-    <section class="featured">
-
-        <h2>Featured Events</h2>
-
-        <div class="event-container">
-
-            <div class="event-card">
-                <h3>Dance Competition</h3>
-                <p>Show your dancing skills and enjoy the stage.</p>
+    <section class="hero">
+        <div class="wrap hero-layout">
+            <div class="hero-content">
+                <p class="eyebrow">THE ANNUAL COLLEGE FEST · 2027</p>
+                <h1>Make memories.<br><em>Make it Genero.</em></h1>
+                <p class="lead">A celebration of creativity, talent, technology and togetherness. Your moment starts here.</p>
+                <div class="hero-actions">
+                    <a class="btn" href="events.html">Explore events</a>
+                    <a class="btn btn-outline" href="register.html">Get your pass</a>
+                </div>
+                <div class="timer" id="countdown">
+                    <small>THE FESTIVAL BEGINS IN</small>
+                    <div class="timer-units">
+                        <span><b id="days">00</b><small>Days</small></span>
+                        <span><b id="hours">00</b><small>Hours</small></span>
+                        <span><b id="minutes">00</b><small>Minutes</small></span>
+                        <span><b id="seconds">00</b><small>Seconds</small></span>
+                    </div>
+                </div>
             </div>
+            
+<div class="quest-stage">
+    <div class="quest-decoration decoration-one">✦</div>
+    <div class="quest-decoration decoration-two">♫</div>
+    <div class="quest-decoration decoration-three">✧</div>
 
-            <div class="event-card">
-                <h3>Code Sprint</h3>
-                <p>Test your programming skills through coding challenges.</p>
+    <div class="quest-board">
+        <div class="quest-header">
+            <div>
+                <span class="quest-label">YOUR FESTIVAL ADVENTURE</span>
+                <h2>Ready, set,<br><em>Genero!</em></h2>
             </div>
-
-            <div class="event-card">
-                <h3>Music Competition</h3>
-                <p>Showcase your musical talent and creativity.</p>
-            </div>
-
+            <div class="quest-icon">✦</div>
         </div>
 
+        <div class="quest-divider"></div>
+
+        <div class="quest-progress-heading">
+            <span>YOUR QUEST PROGRESS</span>
+            <strong id="questProgressText">0 / 3</strong>
+        </div>
+
+        <div class="quest-progress-track">
+            <div id="questProgressBar" class="quest-progress-fill"></div>
+        </div>
+
+        <p class="quest-instruction">Pick your quests and collect your stars!</p>
+
+        <div class="quest-list">
+            <button class="quest-item" data-quest="creative" type="button">
+                <span class="quest-emoji">🎨</span>
+                <span class="quest-details">
+                    <strong>Creative Soul</strong>
+                    <small>Explore your artistic side</small>
+                </span>
+                <span class="quest-star">☆</span>
+            </button>
+
+            <button class="quest-item" data-quest="tech" type="button">
+                <span class="quest-emoji">💻</span>
+                <span class="quest-details">
+                    <strong>Tech Explorer</strong>
+                    <small>Take on a coding challenge</small>
+                </span>
+                <span class="quest-star">☆</span>
+            </button>
+
+            <button class="quest-item" data-quest="stage" type="button">
+                <span class="quest-emoji">🎤</span>
+                <span class="quest-details">
+                    <strong>Born to Shine</strong>
+                    <small>Discover your stage moment</small>
+                </span>
+                <span class="quest-star">☆</span>
+            </button>
+        </div>
+
+        <div id="questReward" class="quest-reward">
+            <span>✦</span>
+            Your festival adventure starts here!
+        </div>
+
+        <div class="quest-footer">
+            <span>GENER0 · FESTIVAL 2027</span>
+            <span>LET'S MAKE MEMORIES ♡</span>
+        </div>
+    </div>
+
+    <div class="quest-side-note">CREATE · EXPLORE · CELEBRATE</div>
+</div>      
     </section>
 
-    <section class="announcements">
-
-        <h2>Latest Announcements</h2>
-
-        <p>Registrations for upcoming college events will open soon!</p>
-
+    <section class="wrap section highlights">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">A LITTLE BIT OF EVERYTHING</p>
+                <h2>More than just a fest.</h2>
+            </div>
+            <p class="section-intro">Bring your talent, meet new people and make every moment count.</p>
+        </div>
+        <div class="highlight-grid">
+            <article class="highlight-card"><span class="highlight-icon">01</span><h3>03 Days</h3><p>Three days filled with energy and excitement.</p></article>
+            <article class="highlight-card"><span class="highlight-icon">06</span><h3>06 Events</h3><p>Different events, new experiences and challenges.</p></article>
+            <article class="highlight-card"><span class="highlight-icon">∞</span><h3>One Campus</h3><p>A place to connect, participate and celebrate together.</p></article>
+        </div>
     </section>
 
-    <footer>
+    <section class="featured-section">
+        <div class="wrap section">
+            <p class="eyebrow">WHAT'S HAPPENING</p>
+            <div class="section-heading">
+                <h2>Find your kind of fun.</h2>
+                <a class="more" href="events.html">View all events →</a>
+            </div>
+            <div id="featuredEvents" class="cards"></div>
+        </div>
+    </section>
 
-        <p>&copy; 2026 Genero - College Event Portal</p>
+    <section class="wrap section plan-promo">
+        <div>
+            <p class="eyebrow">MAKE IT YOURS</p>
+            <h2>Your festival.<br><em>Your own plan.</em></h2>
+            <p>Pick the events you want to attend, build a personal schedule and collect your digital stamps as you register.</p>
+            <a class="btn" href="schedule.html">Build my fest plan</a>
+        </div>
+        <div class="promo-note">
+            <span class="promo-note-label">A LITTLE REMINDER</span>
+            <p>“The best memories are the ones you make together.”</p>
+            <span class="promo-note-sign">— Team Genero</span>
+        </div>
+    </section>
 
-    </footer>
+    <section class="band">
+        <div class="wrap split">
+            <h2>One campus.<br>Endless possibilities.</h2>
+            <div>
+                <p>Whether you're a performer, a problem-solver or a curious explorer, there's a place for you at Genero.</p>
+                <a class="band-link" href="register.html">Be a part of it →</a>
+            </div>
+        </div>
+    </section>
+</main>
 
+<footer>
+    <div class="wrap foot">
+        <b>genero.</b>
+        <span>Made for moments that matter.</span>
+        <span>© <span id="year"></span> Genero College Fest</span>
+    </div>
+</footer>
 </body>
 </html>

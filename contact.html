@@ -1,68 +1,63 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Genero</title>
+    <title>Contact | Genero</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
-
 <body>
-
-    <nav class="navbar">
-        <h2>Genero</h2>
-        <button id="menuBtn">☰</button>
-
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="events.html">Events</a></li>
-            <li><a href="schedule.html">Schedule</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="register.html">Register</a></li>
-        </ul>
-    </nav>
-
-    <section class="page-section">
-        <h1>Contact Us</h1>
-        <p>Have any questions? Send us a message.</p>
-
-        <div class="contact-details">
-            <p><strong>Email:</strong> genero.events@gmail.com</p>
-            <p><strong>Phone:</strong> +91 9876543210</p>
-            <p><strong>Address:</strong> College Campus, Ghaziabad</p>
+<header>
+    <nav class="wrap nav">
+        <a class="logo" href="index.html">genero<span>.</span></a>
+        <button id="menuBtn" class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div id="navLinks" class="links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="register.html">Register</a>
+            <a href="my-registrations.html">My Fest</a>
         </div>
-
-        <form id="contactForm">
-
-            <p>
-                <label for="contactName">Name</label>
-                <input type="text" id="contactName" required>
-            </p>
-
-            <p>
-                <label for="contactEmail">Email</label>
-                <input type="email" id="contactEmail" required>
-            </p>
-
-            <p>
-                <label for="message">Message</label>
-                <textarea id="message" rows="5" required></textarea>
-            </p>
-
-            <button type="submit" class="btn">Send Message</button>
-
+    </nav>
+</header>
+<main>
+    <section class="pagehead"><div class="wrap">
+        <p class="eyebrow">WE'RE HERE TO HELP</p>
+        <h1>Get in touch</h1>
+        <p>Have a question? Send a message to the Genero team.</p>
+    </div></section>
+    <section class="wrap section split contact-layout">
+        <div>
+            <p class="eyebrow">THE ORGANISING TEAM</p>
+            <h2>Let's talk.</h2>
+            <p class="muted">For event-related questions, registration support or general enquiries, reach out to the organizing team.</p>
+            <p><b>Email</b><br>genero@example.com</p>
+            <p><b>Venue</b><br>College Campus</p>
+            <div class="contact-note">We'd love to see you at the fest. See you there!</div>
+        </div>
+        <form id="contactForm" class="form">
+            <h2>Send us a message</h2>
+            <label for="contactName">Your name</label>
+            <input id="contactName" required>
+            <label for="contactEmail">Email address</label>
+            <input id="contactEmail" type="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" required></textarea>
+            <button class="btn" type="submit">Send message</button>
+            <p id="contactMessage" class="message" aria-live="polite"></p>
         </form>
-
-        <p id="contactMessage"></p>
     </section>
-
-    <footer>
-        <p>&copy; 2026 Genero - College Event Portal</p>
-    </footer>
-
+</main>
+<footer>
+    <div class="wrap foot">
+        <b>genero.</b>
+        <span>Made for moments that matter.</span>
+        <span>© <span id="year"></span> Genero College Fest</span>
+    </div>
+</footer>
 </body>
 </html>

@@ -1,85 +1,59 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Register - Genero</title>
+    <title>Register | Genero</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
-
 <body>
-
-    <nav class="navbar">
-        <h2>Genero</h2>
-        <button id="menuBtn">☰</button>
-
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="events.html">Events</a></li>
-            <li><a href="schedule.html">Schedule</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="register.html">Register</a></li>
-        </ul>
+<header>
+    <nav class="wrap nav">
+        <a class="logo" href="index.html">genero<span>.</span></a>
+        <button id="menuBtn" class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div id="navLinks" class="links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="register.html">Register</a>
+            <a href="my-registrations.html">My Fest</a>
+        </div>
     </nav>
-
-    <section class="about">
-
-        <h2>Event Registration</h2>
-        <p>Fill in your details to register for an event.</p>
-
-        <form id="registrationForm">
-
-            <p>
-                <label for="name">Full Name</label><br>
-                <input type="text" id="name" name="name" required>
-            </p>
-
-            <br>
-
-            <p>
-                <label for="email">Email Address</label><br>
-                <input type="email" id="email" name="email" required>
-            </p>
-
-            <br>
-
-            <p>
-                <label for="phone">Phone Number</label><br>
-                <input type="tel" id="phone" name="phone" required>
-            </p>
-
-            <br>
-
-            <p>
-                <label for="event">Select Event</label><br>
-                <select id="event" name="event" required>
-                    <option value="">Choose an event</option>
-                    <option value="Dance Competition">Dance Competition</option>
-                    <option value="Code Sprint">Code Sprint</option>
-                    <option value="Music Competition">Music Competition</option>
-                    <option value="Photography Contest">Photography Contest</option>
-                    <option value="Quiz Competition">Quiz Competition</option>
-                    <option value="Art Competition">Art Competition</option>
-                </select>
-            </p>
-
-            <br>
-
-            <button type="submit" class="btn">Submit Registration</button>
-
+</header>
+<main>
+    <section class="pagehead"><div class="wrap">
+        <p class="eyebrow">SAVE YOUR SPOT</p>
+        <h1>Join the celebration</h1>
+        <p>Fill in your details and get your own Genero festival pass.</p>
+    </div></section>
+    <section class="wrap section narrow">
+        <form id="registrationForm" class="form">
+            <p class="eyebrow">OFFICIAL PARTICIPANT FORM</p>
+            <h2>Participant registration</h2>
+            <label for="name">Full name</label>
+            <input id="name" name="name" required minlength="3" placeholder="Your full name">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" required placeholder="10-digit phone number">
+            <label for="event">Choose an event</label>
+            <select id="event" name="event" required><option value="">Select an event</option></select>
+            <button class="btn" type="submit">Complete registration</button>
+            <p id="registrationMessage" class="message" aria-live="polite"></p>
+            <div id="ticketPreview"></div>
         </form>
-
-        <p id="registrationMessage"></p>
-
     </section>
-
-    <footer>
-        <p>&copy; 2026 Genero - College Event Portal</p>
-    </footer>
-
+</main>
+<footer>
+    <div class="wrap foot">
+        <b>genero.</b>
+        <span>Made for moments that matter.</span>
+        <span>© <span id="year"></span> Genero College Fest</span>
+    </div>
+</footer>
 </body>
 </html>

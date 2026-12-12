@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Fest | Genero</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+    <nav class="wrap nav">
+        <a class="logo" href="index.html">genero<span>.</span></a>
+        <button id="menuBtn" class="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <div id="navLinks" class="links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="register.html">Register</a>
+            <a href="my-registrations.html">My Fest</a>
+        </div>
+    </nav>
+</header>
+<main>
+    <section class="pagehead"><div class="wrap">
+        <p class="eyebrow">YOUR FESTIVAL, YOUR MEMORIES</p>
+        <h1>My Genero passport</h1>
+        <p>Your registrations and event stamps, all in one place.</p>
+    </div></section>
+    <section class="wrap section">
+        <div class="passport-head">
+            <div><p class="eyebrow">THE FESTIVAL PASSPORT</p><h2>Collect your moments.</h2><p class="muted">Every event you register for earns a digital stamp.</p></div>
+            <div class="passport-count"><strong id="passportCount">0</strong><span>STAMPS</span></div>
+        </div>
+        <div id="passportStamps" class="stamp-grid"></div>
+        <div class="section-subhead"><div><p class="eyebrow">YOUR BOOKINGS</p><h2>My registrations</h2></div></div>
+        <div id="myRegistrations" class="schedule"></div>
+    </section>
+</main>
+<footer>
+    <div class="wrap foot">
+        <b>genero.</b>
+        <span>Made for moments that matter.</span>
+        <span>© <span id="year"></span> Genero College Fest</span>
+    </div>
+</footer>
+</body>
+</html>
